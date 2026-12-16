@@ -6,7 +6,7 @@ I analyzed sales data from the Chinook sample music store database using SQLite 
 
 ## Dashboard Preview
 
-![Chinook Sales Analysis Excel Dashboard](images/dashboard.png)
+![Chinook Sales Analysis Excel Dashboard](dashboard.png)
 
 The Top N dropdown controls the country and genre revenue charts.
 
